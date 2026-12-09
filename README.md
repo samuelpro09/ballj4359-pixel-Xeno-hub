@@ -1,2 +1,3 @@
-# ballj4359-pixel-Xeno-hub
-ballj4359-pixel/Xeno-hub
+loadstring(game:HttpGet("https://pastefy.app/LCLXe615/RAW"))()
+
+
